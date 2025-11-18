@@ -108,7 +108,7 @@ export default function Products() {
                 <img
                   src={p.img}
                   alt={p.title}
-                  className="w-full h-96 object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-96 object-cover transition-transform duration-700 group-hover:scale-110 max-w-full"
                 />
 
                 {/* Overlay Text Sliding from bottom */}

@@ -36,7 +36,7 @@ function Aboutus() {
                 shadow-[0_15px_45px_rgba(0,0,0,0.9)]
                 hover:shadow-[0_10px_45px_rgba(0,0,0,0.5)]
                 transition-shadow duration-300 ease-in-out
-                w-full sm:w-[95%] md:w-[100%] lg:w-full xl:w-[110%]
+                w-full sm:w-[95%] md:w-[100%] lg:w-full xl:w-full max-w-full
                 h-60 sm:h-72 md:h-80 lg:h-[24rem] xl:h-[26rem]
               "
             />
@@ -127,7 +127,7 @@ function Aboutus() {
             transition={{ duration: 1 }}
             viewport={{ once: true }}
           >
-            <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 flex justify-center items-center">
+            <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 max-w-full flex justify-center items-center">
               
               <svg
                 viewBox="0 0 200 200"

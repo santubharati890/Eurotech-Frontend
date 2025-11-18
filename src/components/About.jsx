@@ -14,7 +14,7 @@ export default function About() {
           transition={{ duration: 1 }}
           viewport={{ once: true }}
         >
-          <div className="relative w-48 h-48 md:w-64 md:h-64 lg:w-80 lg:h-80 xl:w-[22rem] xl:h-[22rem] flex justify-center items-center">
+          <div className="relative w-48 h-48 md:w-64 md:h-64 lg:w-80 lg:h-80 xl:w-[22rem] xl:h-[22rem] max-w-full flex justify-center items-center">
 
             {/* Rotating Circular Text */}
             <svg

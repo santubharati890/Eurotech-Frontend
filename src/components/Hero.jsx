@@ -20,7 +20,7 @@ export default function Hero() {
   return (
     <section className="relative h-[105vh] overflow-hidden -mt-28">
       <video
-        className="absolute inset-0 w-full h-full object-cover"
+        className="absolute inset-0 w-full h-full object-cover max-w-full"
         src="herovideo.mp4"
         autoPlay
         loop

@@ -24,7 +24,7 @@ export default function WhyUs() {
             <img
               src="/fff.webp"
               alt="Why choose us"
-              className="w-full h-auto rounded-xl shadow-lg"
+              className="w-full h-auto rounded-xl shadow-lg max-w-full"
             />
           </div>
 
